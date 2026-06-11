@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title data-translate="pageTitle">Devesh & Janhavi — Wedding</title>
-    <meta id="meta-description" name="description" content="Join Devesh & Janhavi on Monday, 6th July 2026. Kalyanam Resort, Indore.">
+    <meta id="meta-description" name="description" content="Join Devesh & Janhavi for Haldi, Sangeet, and Reception, July 2026. Kalyanam Resort, Indore.">
     
     <!-- Fonts -->    <!-- Embedded Fonts -->
     <style>
@@ -3088,8 +3088,8 @@ html[lang="hi"] .footer-quote {
 }
 
 /* ============================================
-   Scroll Up Arrow Indicator (bottom-center
-   of the hero/couple image)
+   Scroll Up Arrow Indicator (bottom-right
+   corner of the hero/couple image)
    ============================================ */
 .scroll-up-indicator {
     position: absolute;
@@ -3193,12 +3193,16 @@ html[lang="hi"] .footer-quote {
     }
 }
 
+/* Tablet — centered horizontally, tighter bottom inset */
 @media (max-width: 1024px) {
     .scroll-up-indicator {
         bottom: 48px;
     }
 }
 
+/* Mobile (≤768px) — anchor to the bottom-center of the
+   in-flow couple image (which sits ABOVE the dark panel),
+   not the bottom of the whole hero section. */
 @media (max-width: 768px) {
     .scroll-up-indicator {
         bottom: auto;
@@ -3222,6 +3226,7 @@ html[lang="hi"] .footer-quote {
     }
 }
 
+/* Extra small phones */
 @media (max-width: 480px) {
     .scroll-up-indicator {
         top: calc(var(--nav-height) + var(--hero-photo-h) - 82px);
@@ -3460,31 +3465,7 @@ html[lang="hi"] .footer-quote {
                     </header>
 
                     <div class="events-cards-container">
-                        <div class="events-cards-wrapper">
-                            <!-- Mehendi -->
-                            <article class="royal-event-card royal-event-card--mehendi">
-                                <div class="royal-event-card__frame" aria-hidden="true">
-                                    <span class="royal-event-card__corner royal-event-card__corner--tl"></span>
-                                    <span class="royal-event-card__corner royal-event-card__corner--tr"></span>
-                                    <span class="royal-event-card__corner royal-event-card__corner--bl"></span>
-                                    <span class="royal-event-card__corner royal-event-card__corner--br"></span>
-                                </div>
-                                <div class="royal-event-card__shine" aria-hidden="true"></div>
-                                <div class="royal-event-icon-wrap">
-                                    <span class="royal-event-icon-ring" aria-hidden="true"></span>
-                                    <svg class="royal-event-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <path d="M12 22c-4-6-8-10-8-14a8 8 0 0 1 16 0c0 4-4 8-8 14z"/>
-                                        <path d="M12 8v8M9 11h6"/>
-                                    </svg>
-                                </div>
-                                <h3 class="royal-event-name" data-translate="mehendiName">Mehendi</h3>
-                                <p class="royal-event-date" data-translate="mehendiDate">04 JULY 2026</p>
-                                <p class="royal-event-attire" data-translate="mehendiAttire">Attire: Mehendi Green</p>
-                                <p class="royal-event-venue" data-translate="mehendiLocation">Shri Simandhar Swami Rajendra Suri Gyan Mandir, 483, Sector B, Gumasta Nagar, Scheme 71, Indore, Madhya Pradesh 452009</p>
-                            </article>
-
-                            <!-- Haldi -->
-                            <article class="royal-event-card royal-event-card--haldi">
+                        <div class="events-cards-wrapper"><!-- Mehendi --><!-- Haldi --><article class="royal-event-card royal-event-card--haldi">
                                 <div class="royal-event-card__frame" aria-hidden="true">
                                     <span class="royal-event-card__corner royal-event-card__corner--tl"></span>
                                     <span class="royal-event-card__corner royal-event-card__corner--tr"></span>
@@ -3505,10 +3486,7 @@ html[lang="hi"] .footer-quote {
                                 <p class="royal-event-time" data-translate="haldiTime">2 PM ONWARDS</p>
                                 <p class="royal-event-attire" data-translate="haldiAttire">Attire: Rust Orange</p>
                                 <p class="royal-event-venue" data-translate="haldiLocation">Kalyanam Hotel and Resort</p>
-                            </article>
-
-                            <!-- Rangilo Sangeet Samaroh -->
-                            <article class="royal-event-card royal-event-card--sangeet">
+                            </article><!-- Rangilo Sangeet Samaroh --><article class="royal-event-card royal-event-card--sangeet">
                                 <div class="royal-event-card__frame" aria-hidden="true">
                                     <span class="royal-event-card__corner royal-event-card__corner--tl"></span>
                                     <span class="royal-event-card__corner royal-event-card__corner--tr"></span>
@@ -3528,34 +3506,7 @@ html[lang="hi"] .footer-quote {
                                 <p class="royal-event-date" data-translate="sangeetDate">05 JULY 2026</p>
                                 <p class="royal-event-time" data-translate="sangeetTime">EVENING 7 PM ONWARDS</p>
                                 <p class="royal-event-venue" data-translate="sangeetLocation">Kalyanam Hotel and Resort</p>
-                            </article>
-
-                            <!-- Sagai -->
-                            <article class="royal-event-card royal-event-card--wedding">
-                                <div class="royal-event-card__frame" aria-hidden="true">
-                                    <span class="royal-event-card__corner royal-event-card__corner--tl"></span>
-                                    <span class="royal-event-card__corner royal-event-card__corner--tr"></span>
-                                    <span class="royal-event-card__corner royal-event-card__corner--bl"></span>
-                                    <span class="royal-event-card__corner royal-event-card__corner--br"></span>
-                                </div>
-                                <div class="royal-event-card__shine" aria-hidden="true"></div>
-                                <div class="royal-event-icon-wrap">
-                                    <span class="royal-event-icon-ring" aria-hidden="true"></span>
-                                    <svg class="royal-event-icon" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                        <path d="M4 20h16"/>
-                                        <path d="M6 20V10l6-6 6 6v10"/>
-                                        <path d="M9 14h6"/>
-                                        <path d="M12 4v6"/>
-                                    </svg>
-                                </div>
-                                <h3 class="royal-event-name" data-translate="weddingName">Sagai</h3>
-                                <p class="royal-event-date" data-translate="weddingDate">06 JULY 2026</p>
-                                <p class="royal-event-time" data-translate="weddingTime">11:30 AM ONWARDS</p>
-                                <p class="royal-event-venue" data-translate="weddingLocation">Kalyanam Hotel and Resort</p>
-                            </article>
-
-                            <!-- Reception -->
-                            <article class="royal-event-card royal-event-card--reception">
+                            </article><!-- Sagai --><!-- Reception --><article class="royal-event-card royal-event-card--reception">
                                 <div class="royal-event-card__frame" aria-hidden="true">
                                     <span class="royal-event-card__corner royal-event-card__corner--tl"></span>
                                     <span class="royal-event-card__corner royal-event-card__corner--tr"></span>
@@ -4591,7 +4542,7 @@ const translations = {
         mehendiName: "Mehendi",
         mehendiDate: "04 JULY 2026",
         mehendiAttire: "Attire: Mehendi Green",
-        mehendiLocation: "Shri Simandhar Swami Rajendra Suri Gyan Mandir, 483, Sector B, Gumasta Nagar, Scheme 71, Indore, Madhya Pradesh 452009",
+        mehendiLocation: "Venue to be announced",
         sangeetName: "Rangilo Sangeet Samaroh",
         sangeetDate: "05 JULY 2026",
         sangeetTime: "EVENING 7 PM ONWARDS",
@@ -4682,7 +4633,7 @@ const translations = {
         groomName: "देवेश",
         brideName: "जान्हवी",
         nameAmp: "और",
-        tagline: "दो दिल, एक पवित्र व्रत",
+        tagline: "दो दिल, एक पवित्र बंधन",
         weddingDate: "सोमवार, 6 जुलाई 2026",
         venueShort: "कल्याणम रिसॉर्ट, इंदौर",
         theWeddingOf: "विवाह समारोह",
@@ -4700,7 +4651,7 @@ const translations = {
         mehendiName: "मेहंदी",
         mehendiDate: "04 जुलाई 2026",
         mehendiAttire: "पोशाक: मेहंदी ग्रीन",
-        mehendiLocation: "श्री सीमंधर स्वामी राजेंद्र सूरि ज्ञान मंदिर, 483, सेक्टर बी, गुमाश्ता नगर, स्कीम 71, इंदौर, मध्य प्रदेश 452009",
+        mehendiLocation: "स्थान शीघ्र घोषित किया जाएगा",
         sangeetName: "रंगीलो संगीत समारोह",
         sangeetDate: "05 जुलाई 2026",
         sangeetTime: "शाम 7 बजे से",
